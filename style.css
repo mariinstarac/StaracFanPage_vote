@@ -1,0 +1,15 @@
+
+body{
+  background: linear-gradient(180deg,#071028 0%, #0b1630 100%);
+  color:white;
+  font-family: Arial, sans-serif;
+  margin:0; padding:20px;
+}
+header {text-align:center; margin-bottom:20px;}
+#cardsGrid {display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:15px;}
+.card {background: rgba(255,255,255,0.05); padding:10px; border-radius:14px; box-shadow:0 8px 20px rgba(2,6,23,0.6);}
+.card img {width:100%; border-radius:12px;}
+.card .name {font-weight:bold; margin-top:8px; text-align:center;}
+.card button {margin-top:8px; width:100%; padding:8px; border:none; border-radius:10px; background: linear-gradient(90deg,#ff4da6,#ffce00); color:#061028; font-weight:bold; cursor:pointer;}
+.card.eliminated {filter:grayscale(0.9) brightness(0.7); opacity:0.8;}
+.card .badge-elim {position:absolute;top:10px;right:10px; background:#222; padding:4px 6px; border-radius:999px; color:#ffce00; font-size:12px;}
